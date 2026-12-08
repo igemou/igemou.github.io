@@ -7,7 +7,7 @@
   "tags": ["Explainability", "Representations"],
   "links": {"link": "https://arxiv.org/abs/2606.04209", "pdf": "https://arxiv.org/pdf/2606.04209"},
   "bib": {"type": "misc", "key": "gemou2026diagnosing", "eprint": "2606.04209", "archivePrefix": "arXiv", "primaryClass": "cs.LG"}
-  }
+  },
   {
     "date": "2026-05",
     "venue": "ESOC '26 abstract",
