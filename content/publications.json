@@ -1,13 +1,13 @@
 [
   {
-    "date": "2026-06",
-    "venue": "arXiv '26",
-    "title": "A Geometric View of Counterfactual Behavior: Interaction of Boundary Proximity and Local Support",
-    "authors": ["Ioanna Gemou", "Matteo Gamba", "Randall Balestriero", "Ritambhara Singh"],
-    "tags": ["Explainability", "Representations"],
-    "links": { "link": "https://arxiv.org/abs/2606.04209", "pdf": "https://arxiv.org/pdf/2606.04209" },
-    "bib": { "type": "misc", "key": "gemou2026geometric", "eprint": "2606.04209", "archivePrefix": "arXiv", "primaryClass": "cs.LG" }
-  },
+  "date": "2026-06",
+  "venue": "arXiv '26",
+  "title": "Diagnosing Counterfactual Behavior through Local Representation Geometry",
+  "authors": ["Ioanna Gemou", "Matteo Gamba", "Randall Balestriero", "Ritambhara Singh"],
+  "tags": ["Explainability", "Representations"],
+  "links": {"link": "https://arxiv.org/abs/2606.04209", "pdf": "https://arxiv.org/pdf/2606.04209"},
+  "bib": {"type": "misc", "key": "gemou2026diagnosing", "eprint": "2606.04209", "archivePrefix": "arXiv", "primaryClass": "cs.LG"}
+  }
   {
     "date": "2026-05",
     "venue": "ESOC '26 abstract",
